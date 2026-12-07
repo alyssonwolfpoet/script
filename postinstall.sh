@@ -12,6 +12,16 @@ sudo apt full-upgrade
 #Limpeza de Cache
 sudo apt clean
 sudo apt autoclean
+# ==========================================
+# LIMPEZA DO SISTEMA
+# ==========================================
+
+sudo apt autoremove -y
+sudo apt autoclean -y
+sudo apt-get update && sudo apt-get dist-upgrade -y && sudo apt-get clean && sudo apt-get autoremove -y
+sudo snap refresh
+sudo flatpak update
+echo "Pós-instalação concluída!"
 
 #Multimídia e codecs
 echo "=============================="
@@ -75,7 +85,7 @@ sudo apt install timeshift -y
 echo "=============================="
 echo "Aplicativos gráficos"
 echo "=============================="
-sudo apt install gimp inkscape obs-studio kdenlive -y
+sudo apt install inkscape obs-studio kdenlive -y #gimp
 
 #Personalização da interface
 echo "=============================="
